@@ -2,7 +2,15 @@
 <qualifiedTypeNameHistroy>
     <fullyQualifiedTypeName name="slide1_1.MayTinh"/>
     <fullyQualifiedTypeName name="java.lang.Double"/>
-    <fullyQualifiedTypeName name="java.lang.String"/>
     <fullyQualifiedTypeName name="slide1_1.Animal"/>
     <fullyQualifiedTypeName name="java.lang.Override"/>
+    <fullyQualifiedTypeName name="java.lang.reflect.Array"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="java.lang.System"/>
+    <fullyQualifiedTypeName name="java.lang.Void"/>
+    <fullyQualifiedTypeName name="java.lang.String"/>
+    <fullyQualifiedTypeName name="entity.importProduct"/>
+    <fullyQualifiedTypeName name="entity.PRODUCT"/>
+    <fullyQualifiedTypeName name="dao.ProductDao"/>
 </qualifiedTypeNameHistroy>
